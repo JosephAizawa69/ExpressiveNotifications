@@ -17,8 +17,9 @@ A clean, privacy-first Android app that records notification history **only for 
 - **No Internet Access. Built For Privacy** — Zero `INTERNET` permission and zero Google Play Services dependency.
 
 ## Google Play Store Notes
+- **Privacy Policy URL (GitHub Pages):** `https://josephaizawa69.github.io/ExpressiveNotifications/privacy.html` (source in [`docs/privacy.html`](docs/privacy.html)).
 - Run `gradle bundleRelease` to generate the unsigned Android App Bundle at `app/build/outputs/bundle/release/app-release.aab`, then sign with your own upload keystore in Android Studio or `jarsigner`/`apksigner`.
-- In Play Console, complete the **Data Safety** form (no data collected, no data shared), provide a **Privacy Policy URL**, and submit the **`QUERY_ALL_PACKAGES`** declaration explaining that users manually choose any installed app to record notifications from.
+- In Play Console, complete the **Data Safety** form (no data collected, no data shared), provide the **Privacy Policy URL** above, and submit the **`QUERY_ALL_PACKAGES`** declaration explaining that users manually choose any installed app to record notifications from.
 
 ## Credits
 Made by **Joseph Aizawa**
