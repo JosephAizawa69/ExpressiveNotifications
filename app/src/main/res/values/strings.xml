@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Expressive Notifications</string>
+    <string name="listener_service_label">Expressive Notifications Recorder</string>
+    <string name="github_label">GitHub</string>
+    <string name="github_handle">JosephAizawa69</string>
+    <string name="github_url">https://github.com/JosephAizawa69</string>
+    <string name="telegram_label">Telegram</string>
+    <string name="telegram_handle">@josephaizawa</string>
+    <string name="telegram_url">https://t.me/josephaizawa</string>
+    <string name="author_name">Joseph Aizawa</string>
+</resources>
